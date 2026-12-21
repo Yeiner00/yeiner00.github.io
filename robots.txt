@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeiner00.github.io/sitemap.xml
+Sitemap: https://yeiner00.github.io/rolendario/sitemap.xml
