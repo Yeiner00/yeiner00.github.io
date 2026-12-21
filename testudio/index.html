@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Testudio · Tests y repaso para Android</title>
+  <meta name="description" content="Estudia con tus propias preguntas, entiende tus errores y repasa sin conexión en Android. Prueba un test de tres preguntas aquí mismo.">
+  <meta name="theme-color" content="#070d19">
+  <link rel="canonical" href="https://yeiner00.github.io/testudio/">
+  <meta property="og:title" content="Testudio · Estudia con tests a tu ritmo">
+  <meta property="og:description" content="Prueba un test corto y descubre cómo repasar con tus propias preguntas en Android.">
+  <meta property="og:image" content="https://yeiner00.github.io/testudio/assets/portada.jpg">
+  <meta property="og:image:alt" content="Testudio, un libro azul con una tarjeta marcada">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yeiner00.github.io/testudio/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="test.js" defer></script>
+</head>
+<body id="inicio">
+  <a href="#principal" class="skip">Saltar al contenido</a>
+  <header class="wrap">
+    <a href="#inicio"><img class="logo" width="534" height="104" src="assets/marca.svg" alt="Testudio" fetchpriority="high"></a>
+    <nav aria-label="Navegación principal">
+      <a href="#app">Cómo funciona</a>
+      <a href="#preguntas">Preguntas frecuentes</a>
+      <a class="contact" href="mailto:yeiner00@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contacto</a>
+    </nav>
+  </header>
+  <main id="principal">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap split">
+        <div class="intro">
+          <h1 id="titulo">Estudia con tests <br><span>a tu ritmo.</span></h1>
+          <p>Practica con tus propias preguntas, entiende cada error y repasa lo que más te cuesta.</p>
+          <div class="actions">
+            <a class="button" href="#demo" id="try" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z"/></svg>Probar el test</a>
+            <a class="more" href="#app">Ver la app <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          </div>
+          <p class="release"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.8 8 3.5 4m14.7 4 2.3-4M1.5 17.5a10.5 10.5 0 0 1 21 0z" fill="currentColor"/><path stroke="#070d19" stroke-width="2.5" d="M7 13h.01m9.99 0h.01"/></svg>Próximamente en Google Play</p>
+        </div>
+        <div class="stack" id="demo" tabindex="-1">
+          <form hidden id="quiz" action="#demo" aria-labelledby="topic" autocomplete="off">
+            <div class="top"><strong id="topic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="12" ry="3" transform="rotate(-33 12 12)"/></svg>Sistema solar</strong><span id="count"></span></div>
+            <progress max="3" value="1" aria-label="Pregunta actual"></progress>
+            <fieldset>
+              <legend><span id="prompt"></span><img src="assets/planeta.svg" alt="" width="144" height="108" fetchpriority="high"></legend>
+              <div id="choices"></div>
+              <p id="hint" role="alert" hidden>Elige una respuesta para continuar.</p>
+            </fieldset>
+            <div id="feedback" tabindex="-1" hidden></div>
+            <button class="button" type="submit" id="submit">Comprobar respuesta</button>
+          </form>
+          <noscript><img class="fallback" src="assets/explicacion.webp" width="810" height="1440" alt="Testudio muestra la respuesta y su explicación."><p>Activa JavaScript para probar el test aquí.</p></noscript>
+        </div>
+      </div>
+    </section>
+    <div class="benefits">
+      <ul class="wrap">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 3 18 18M2 9a16 16 0 0 1 3-2M9 5a16 16 0 0 1 13 4M5 12.5a11 11 0 0 1 4-2m5-.5a11 11 0 0 1 5 2.5M8 16a6.5 6.5 0 0 1 8 0M12 19.5h.01"/></svg>Sin conexión</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="7" r="4"/><path d="M2 21a8 8 0 0 1 12-7M16 13l6 6m0-6-6 6"/></svg>Sin cuenta</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3.5 5v6c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5Z"/><path d="m8 12 3 3 5-6"/></svg>Sin anuncios</li>
+      </ul>
+    </div>
+    <section class="wrap tour" id="app">
+      <h2>Cómo funciona <span>Testudio</span></h2>
+      <div class="steps">
+        <figure>
+          <figcaption><h3>Elige un mazo</h3><p>Empieza con biología o programación. También puedes importar tus propias preguntas.</p></figcaption>
+          <img loading="lazy" src="assets/biblioteca.webp" width="810" height="1440" alt="Biblioteca con buscador y dos mazos de ejemplo">
+        </figure>
+        <figure>
+          <figcaption><h3>Comprueba tu respuesta</h3><p>Lee la explicación y marca con la bandera las preguntas que quieras volver a practicar.</p></figcaption>
+          <img loading="lazy" src="assets/explicacion.webp" width="810" height="1440" alt="Pregunta de verdadero o falso con una explicación sobre las células procariotas">
+        </figure>
+        <figure>
+          <figcaption><h3>Repasa tus errores</h3><p>Consulta tus aciertos al terminar. En el próximo test verás antes las preguntas que más te cuestan.</p></figcaption>
+          <img loading="lazy" src="assets/resumen.webp" width="810" height="1440" alt="Resumen de una práctica con cuatro aciertos y ningún error">
+        </figure>
+      </div>
+    </section>
+    <section class="wrap faq" id="preguntas">
+      <h2>Preguntas frecuentes</h2>
+      <div>
+        <details><summary>¿Cuándo podré descargar Testudio?</summary><p>Estamos preparando la primera versión para Google Play. La app estará disponible en español para Android 7.0 o posterior. Mientras tanto, puedes <a href="#demo">probar el test de esta página</a>.</p></details>
+        <details><summary>¿Cómo agrego mis preguntas?</summary><p>En la biblioteca, pulsa el botón +. Puedes elegir un archivo JSON o pegar su contenido. La guía de la app incluye una plantilla que puedes copiar y editar. Cada mazo admite hasta 2.000 preguntas y 2 MiB.</p></details>
+        <details><summary>¿Qué tipos de preguntas puedo usar?</summary><p>La app admite opción única, selección múltiple, verdadero o falso y asociación de conceptos. En un mismo mazo puedes combinar los cuatro formatos.</p></details>
+        <details><summary>¿Cómo decide la app qué debo repasar?</summary><p>Testudio da prioridad a las preguntas nuevas y a las que necesitas reforzar. Cada vez que aciertas, pasa más tiempo hasta que la pregunta vuelve a aparecer. También puedes adelantar el repaso.</p></details>
+        <details><summary>¿Dónde se guarda mi progreso?</summary><p>La app guarda tus mazos y resultados en el dispositivo. Según tus ajustes, Android puede incluirlos en copias de seguridad o transferirlos a otro teléfono. La prueba de esta página se reinicia al recargarla. Consulta la <a href="https://yeiner00.github.io/testudio-privacidad/">política de privacidad</a>.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="#inicio"><img class="logo" loading="lazy" width="534" height="104" src="assets/marca.svg" alt="Testudio · Volver arriba"></a>
+    <span>© Yeiner Castro</span>
+    <a href="mailto:yeiner00@gmail.com">yeiner00@gmail.com</a>
+    <a href="https://yeiner00.github.io/testudio-privacidad/">Política de privacidad</a>
+  </footer>
+</body>
+</html>
